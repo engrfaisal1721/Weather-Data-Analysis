@@ -19,9 +19,7 @@ weather-data-analysis/
 ├── README.md # Project documentation
 ```
 #### Liberaries Used
-```
-pnadas
-matplotlib
-seaborn
-requests
-```
+- pnadas
+- matplotlib
+- seaborn
+- requests
