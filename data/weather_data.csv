@@ -1,0 +1,12 @@
+,city,Temperature (C),Humidity (%),Weather,Weather Description,Wind Speed (m/s)
+0,Dubai,304.11,48,Clear,clear sky,1.54
+1,London,277.6,86,Clear,clear sky,1.79
+2,New York,284.52,60,Clouds,overcast clouds,3.6
+3,Islamabad,299.73,46,Clear,clear sky,2.68
+4,Paris,280.3,92,Clouds,broken clouds,5.66
+5,Mumbai,303.14,66,Haze,haze,3.09
+6,Sydney,298.78,44,Clouds,few clouds,9.77
+7,Moscow,281.2,70,Clouds,overcast clouds,5.31
+8,Cairo,294.72,75,Clear,clear sky,3.96
+9,Toronto,276.33,86,Clouds,few clouds,4.92
+10,Singapore,306.54,51,Clouds,broken clouds,3.6
